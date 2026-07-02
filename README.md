@@ -3,6 +3,19 @@
 ## Visao geral
 Este projeto analisa o `Student Performance Data Set`, da UCI Machine Learning Repository, para classificar estudantes com risco de baixo desempenho academico. A estrutura foi reorganizada para melhorar leitura, reproducao e manutencao futura.
 
+## Destaques
+- projeto academico refatorado para formato de portfolio
+- pipeline modular com `Pipeline` e `ColumnTransformer`
+- comparacao entre `LogisticRegression` e `RandomForestClassifier`
+- avaliacao em conjunto de teste separado, com foco em `recall`
+- notebook final enxuto, apoiado por modulos reutilizaveis em `src/`
+
+## Navegacao rapida
+- notebook principal: [notebooks/student_performance_analysis.ipynb](notebooks/student_performance_analysis.ipynb)
+- documentacao tecnica: [docs/project_explanation.md](docs/project_explanation.md)
+- decisoes de modelagem: [docs/modeling_decisions.md](docs/modeling_decisions.md)
+- roteiro de apresentacao: [docs/presentation_script.md](docs/presentation_script.md)
+
 ## Sobre este projeto
 Este repositorio nasceu da refatoracao de um trabalho academico antigo de Machine Learning. O objetivo aqui nao e apresentar uma solucao de producao, e sim transformar um estudo educacional em um projeto de portfolio claro, executavel e tecnicamente mais consistente.
 
@@ -153,7 +166,7 @@ jupyter notebook notebooks/student_performance_analysis.ipynb
 
 Ao rodar o notebook, os graficos sao salvos automaticamente em `reports/figures/`.
 
-## Limitações
+## Limitacoes
 - A base e relativamente pequena para generalizacoes amplas.
 - O conjunto de dados representa um contexto educacional especifico.
 - O projeto foi mantido como estudo supervisionado introdutorio, nao como ferramenta real de decisao academica.
