@@ -10,6 +10,7 @@ venv/
 env/
 .deps/
 .mplconfig/
+.jupyter_config/
 
 # Jupyter
 .ipynb_checkpoints/

@@ -161,10 +161,19 @@ pip install -r requirements.txt
 4. Execute o notebook:
 
 ```bash
-jupyter notebook notebooks/student_performance_analysis.ipynb
+python -m jupyter nbconvert --to notebook --execute --inplace notebooks/student_performance_analysis.ipynb
 ```
 
-Ao rodar o notebook, os graficos sao salvos automaticamente em `reports/figures/`.
+Se voce preferir explorar interativamente, abra `notebooks/student_performance_analysis.ipynb` no VS Code ou em outro frontend Jupyter ja instalado na sua maquina. Ao rodar o notebook, os graficos sao salvos automaticamente em `reports/figures/`.
+
+## Testes e validacao
+
+Use `pytest` para validar o fluxo principal e `nbconvert` para executar o notebook de ponta a ponta:
+
+```bash
+pytest
+python scripts/validate_notebook.py notebooks/student_performance_analysis.ipynb
+```
 
 ## Limitacoes
 - A base e relativamente pequena para generalizacoes amplas.
